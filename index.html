@@ -7,13 +7,31 @@
 <meta name="description" content="كتاب المرشد المعين في تسهيل حفظ القرآن الكريم — الدفع عند الاستلام والتوصيل لـ 58 ولاية">
 <meta property="og:title" content="المرشد المعين في تسهيل حفظ القرآن الكريم">
 <meta property="og:description" content="الدفع عند الاستلام — التوصيل لـ 58 ولاية">
+<meta property="og:image" content="https://annes-med.github.io/almurshid/img/01.webp">
 <meta name="theme-color" content="#4e3714">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preload" as="image" href="img/01.webp">
 <style>
-html,body{margin:0;height:100%;background:#faf6ee}
-iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+html,body{margin:0;height:100%;background:#faf6ee;font-family:Tahoma,sans-serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block;opacity:0;transition:opacity .3s}
+iframe.on{opacity:1}
+.ld{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#4e3714;text-align:center;padding:20px}
+.ld img{width:min(78vw,340px);height:auto;border:1.5px solid #1f1f1f;border-radius:12px;box-shadow:0 8px 20px rgba(78,55,20,.15)}
+.ld h1{margin:0;font-size:22px}
+.sp{width:30px;height:30px;border:3px solid #e6d6b2;border-top-color:#8a6326;border-radius:50%;animation:r .8s linear infinite}
+@keyframes r{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
-<iframe src="https://script.google.com/macros/s/AKfycbx27jJ3hy7tStLytVWw22I53Gp0E_eQRjj0Vq231-_Xg99PbDlCslIeVX5-NPqTIar5/exec" title="المرشد المعين في تسهيل حفظ القرآن الكريم" allow="clipboard-write"></iframe>
+<div class="ld" id="ld">
+  <img src="img/01.webp" alt="المرشد المعين في تسهيل حفظ القرآن الكريم">
+  <h1>المرشد المعين في تسهيل حفظ القرآن الكريم</h1>
+  <div class="sp" aria-label="جاري التحميل"></div>
+</div>
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbx27jJ3hy7tStLytVWw22I53Gp0E_eQRjj0Vq231-_Xg99PbDlCslIeVX5-NPqTIar5/exec" title="المرشد المعين في تسهيل حفظ القرآن الكريم" allow="clipboard-write"></iframe>
+<script>
+var f=document.getElementById('app');
+f.addEventListener('load',function(){setTimeout(function(){f.className='on';document.getElementById('ld').style.display='none'},350)});
+</script>
 </body>
 </html>
